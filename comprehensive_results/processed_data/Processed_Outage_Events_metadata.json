@@ -1,0 +1,42 @@
+{
+  "dataset_name": "Processed_Outage_Events",
+  "shape": [
+    17,
+    9
+  ],
+  "columns": [
+    "feeder",
+    "original_start",
+    "original_end",
+    "matched_start",
+    "matched_end",
+    "start_diff_min",
+    "end_diff_min",
+    "in_range",
+    "cause"
+  ],
+  "dtypes": {
+    "feeder": "object",
+    "original_start": "object",
+    "original_end": "object",
+    "matched_start": "object",
+    "matched_end": "object",
+    "start_diff_min": "float64",
+    "end_diff_min": "float64",
+    "in_range": "bool",
+    "cause": "object"
+  },
+  "memory_usage_mb": 0.0068721771240234375,
+  "missing_values": {
+    "feeder": 0,
+    "original_start": 0,
+    "original_end": 0,
+    "matched_start": 0,
+    "matched_end": 0,
+    "start_diff_min": 0,
+    "end_diff_min": 0,
+    "in_range": 0,
+    "cause": 0
+  },
+  "created_on": "2025-11-11T21:05:33.074776"
+}

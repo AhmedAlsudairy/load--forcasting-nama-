@@ -1,0 +1,49 @@
+{
+  "model_type": "Enhanced XGBoost Regressor",
+  "best_parameters": {
+    "learning_rate": 0.1,
+    "max_depth": 5,
+    "n_estimators": 100
+  },
+  "best_cv_score": 0.7318768993801864,
+  "feature_columns": [
+    "KHBR01_K_LN01_Q0_Y_PH_I",
+    "KHBR01_K_LN02_Q0_Y_PH_I",
+    "KHBR01_K_LN03_Q0_Y_PH_I",
+    "KHBR01_K_LN04_Q0_Y_PH_I",
+    "KHBR01_K_LN05_Q0_Y_PH_I",
+    "KHBR01_K_LN06_Q0_Y_PH_I",
+    "KHBR01_K_LN07_Q0_Y_PH_I",
+    "KHBR01_K_LN08_Q0_Y_PH_I",
+    "LN01_Maintenance",
+    "LN02_Maintenance",
+    "LN03_Maintenance",
+    "LN04_Maintenance",
+    "LN05_Maintenance",
+    "LN06_Maintenance",
+    "LN07_Maintenance",
+    "LN08_Maintenance",
+    "Temperature_C"
+  ],
+  "target_column": "Humidity_Percent",
+  "n_features": 17,
+  "model_size_mb": 0.24894428253173828,
+  "created_on": "2025-11-11T23:07:55.312094",
+  "performance_summary": {
+    "model_type": "Enhanced XGBoost",
+    "target_variable": "Humidity_Percent",
+    "train_metrics": {
+      "mse": 26.83653312748742,
+      "rmse": 5.1803989351677755,
+      "mae": 4.012915981352756,
+      "r2": 0.8681534131782893
+    },
+    "test_metrics": {
+      "mse": 45.845639723396786,
+      "rmse": 6.770940830002636,
+      "mae": 5.28776745846397,
+      "r2": 0.7727617187280241
+    },
+    "analysis_date": "2025-11-11T23:07:52.475999"
+  }
+}

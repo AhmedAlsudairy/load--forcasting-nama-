@@ -1,0 +1,21 @@
+{
+  "dataset_name": "Weather_Data_Summary",
+  "shape": [
+    9,
+    2
+  ],
+  "columns": [
+    "Unnamed: 0",
+    "Value"
+  ],
+  "dtypes": {
+    "Unnamed: 0": "object",
+    "Value": "object"
+  },
+  "memory_usage_mb": 0.0013132095336914062,
+  "missing_values": {
+    "Unnamed: 0": 0,
+    "Value": 0
+  },
+  "created_on": "2025-11-11T21:05:33.066768"
+}

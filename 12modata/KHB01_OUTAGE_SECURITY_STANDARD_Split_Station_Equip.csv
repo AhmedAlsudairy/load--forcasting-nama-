@@ -1,0 +1,170 @@
+﻿,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,"Unplanned Outages Summary  - New (Outages from 01-Sep-2013): 1/1/2025 - 30/9/2025 
+Region: NB 
+District: Khabourah 
+Substation: AL KHABOURAH 01 33/11 KV Primary Substation ",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+S.No,ID,Outage Ref,Reg,Dist,Vol,"Region/
+District/
+Reference No.
+((Date))",S/S,,Equip,Relay Indication,Pr Cause/ Sec Cause/ Justification,Operation Action,"Flt Time-
+Rst Time
+",Affected Area,,Amps,Dur,MW,Class,Brch,MWhr,%,"Operation
+Type",Customers Affected
+1,79557,11KV/Z1/062/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/062/2025
+((2/20/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN01,Nil(Manually opened),Asset/DOF set Fault*/DOF Y phase broken near Tx.281 /315 KVA.,"1/. 12:31 (20-02-25)hrs 11KV ABS 006052E opened 
+2/. 12:35hrs Test & CME befor TX.281/315KVA applied 
+3/. 12:43hrs EPTW NO :280263  Issued for DOF Y phase broken near Tx.281 /315 KVA.
+4/. 12:51hrs EPTW NO :280263 Cancelled
+5/. 12:54hrs Test & CME befor TX.281/315KVA removed
+6/. 12:57hrs 11KV ABS 006052E closed manually
+7/.  supply  restored to all areas & system was back to normal.
+","12:31-
+12:57","TX/4, TX 281/315KVA",,6,26,0.1,A,No,0.0433,10,Manually Open,70
+2,80674,11KV/Z1/099/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/099/2025
+((3/17/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN08,Nil(Manually opened),Others/Cause not listed*/To reduce TAP changer at TX-7/2000KVA,"1/. 16:57 (17-03-25)hrs ABS-11 manually opened
+2/. 16:59hrs LT isolator of TX-7/2000KVA manually opened
+3/. 17:02hrs HFU-7 to TX-7/2000KVA manually opened
+4/. 17:03hrs CME-1 at HFU-7 to TX-7/2000KVA applied 
+5/. 17:05hrs EPTW NO :280428  Issued for To reduce tapping at TX-7/2000KVA
+6/. 17:08hrs EPTW NO :280428 Cancelled
+7/. 17:09hrs CME-1 at HFU-7 to TX-7/2000KVA removed
+8/. 17:10hrs HFU-7 to TX-7/2000KVA closed manually
+9/. 17:11hrs LT isolator of TX-7/2000KVA closed manually
+10/. 17:13hrs ABS-11 closed manually
+11/.  supply  restored to all areas & system was back to normal. 
+","16:57-
+17:13","TX 757/200KVA, DSS 7/2MVA, DSS NB08682/500KVA",,3,16,0.05,A,No,0.0133,10,Manually Open,119
+4,81010,11KV/Z1/221/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/221/2025
+((5/27/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN04,Nil(Manually opened),Others/Back feeding/To arrange backfeeding for part of Al Khabourah 02 PSS/11KV Feeder K_LN01,"1/. 00:20 (28-05-25)hrs 11KV Feeder K_LN04 opened by SCADA 
+2/. 00:22hrs 11KV Feeder K_LN04 closed by SCADA
+3/.  supply  restored to all areas & system was back to normal. 
+4/. 08:35 (15-07-25)hrs 11KV Feeder K_LN04 opened by SCADA 
+5/. 08:37hrs 11KV Feeder K_LN04 closed by SCADA
+6/.  supply  restored to all areas & system was back to normal.
+","00:20-
+00:22"," Sur Qtait, Muhaidheeb, Khor Al hainسور قطيط, خور الهند, محيضيب وحلة الحصن ",,7,2,0.12,A,No,0,100,Manually Open,117
+,,,,,,,,,,,,,"08:35-
+08:37"," Sur Qtait, Muhaidheeb, Khor Al hainسور قطيط, خور الهند, محيضيب وحلة الحصن ",,57,2,0.95,A,No,0.03,100,Manually Open,117
+6,81059,11KV/Z1/245/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/245/2025
+((6/10/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN08,Nil(Manually opened),Accident/Pole leaned/Becuse of accident pole leaned between main ABS and ABS-71,"1/. 19:58 (10-06-25)hrs 11KV Feeder K_LN08 opened by SCADA 
+2/. 19:59hrs ABS-71 opened 
+3/. 20:02hrs RMU-56 intrlink with Hijary K-LN04 closed 
+4/. 20:08hrs main ABS opened 
+5/. 20:12hrs Test & CME1 after main ABS applied 
+6/. 20:15hrs Test & CME2 before ABS-71 applied 
+7/. 20:16hrs EPTW NO :280913  Issued for Between main ABS and ABS-71 pole leaned 
+8/. 20:41hrs EPTW NO :280913 Cancelled
+9/. 20:43hrs CME1 after main ABS removed
+10/. 20:46hrs  CME2 before ABS-71 removed
+11/. 20:48hrs main ABS closed 
+12/. 20:55hrs RMU-56 intrlink with Hijary K-LN04 opened 
+13/. 20:56hrs ABS-71 closed 
+14/. 21:00hrs 11KV Feeder K_LN08 charged by SCADA
+15/.  system was back to normal. 
+","19:58-
+20:02"," Khor Rasal, Qasbiat Azzaabخور رسل وقصبية الزعاب ",,123,4,2.05,B,No,0.1367,100,Manually Open,1191
+,,,,,,,,,,,,,"20:55-
+21:00"," Khor Rasal, Qasbiat Azzaabخور رسل وقصبية الزعاب ",,123,5,2.05,B,No,0.1708,100,Manually Open,1191
+8,82601,11KV/Z1/349/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/349/2025
+((8/12/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN01,E/F ,Asset/PG clamp fault/PG clamp fault near TX 178/100KVA in R phase ,"1/. 00:38 (12-08-25)hrs 11KV Feeder K_LN01 tripped
+2/. 00:41hrs 11KV Feeder K_LN01 autoreclosed
+3/.  supply  restored to all areas & system was back to normal. 
+4/. 02:00hrs RMU39  towards TX 178 manually opened
+5/. 02:04hrs Test Voltage & CME1 in near TX40 applied 
+6/. 02:07hrs Test Voltage & CME2 ner ABS 006053E  applied 
+7/. 02:08hrs EPTW NO :281336  Issued for PG clamp fault near TX 178/100KVA in R phase 
+8/. 02:14hrs EPTW NO :281336 Cancelled
+9/. 02:16hrs CME2 ner ABS 006053E  removed
+10/. 02:18hrs CME1 in near TX40 removed
+11/. 02:22hrs RMU39  towards TX 178 closed manually
+12/.  supply  restored to all areas & system was back to normal. 
+","00:38-
+00:41"," Post Office, National High Way( To Sohar), OIFC, Oman Arab Bank, Qasbiat Al Zaab, Qasbiat Al Hawasna,harah jadidah , khor rusal,q.zaab&q.hawasnah مسيله,سور الدواحنه, خور رسل,قصبية الزعاب و قصبية الحواسنه ",,163,3,2.72,B,No,0.1358,100,Protection Trip,704
+,,,,,,,,,,,,,"02:00-
+02:22"," Post Office, National High Way( To Sohar), OIFC, Oman Arab Bank, Qasbiat Al Zaab, Qasbiat Al Hawasna,harah jadidah , khor rusal,q.zaab&q.hawasnah مسيله,سور الدواحنه, خور رسل,قصبية الزعاب و قصبية الحواسنه ",,83,22,1.38,A,No,0.5072,70,Manually Open,493
+9,82619,11KV/Z1/357/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/357/2025
+((8/16/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN02,Nil(Manually opened),Vegetation/Tree touching/On line patrolling found tree touching and make spark near Al Khaborah 01 PSS ,"1/. 19:14 (16-08-25)hrs 11KV Feeder K_LN02 opened by SCADA 
+2/. 19:20hrs Remove Tree from OHL by operated road 
+3/. 19:23hrs 11KV Feeder K_LN02 closed by SCADA
+4/.  supply  restored to all areas & system was back to normal. 
+","19:14-
+19:23"," Sarhat, ROP, KHB Municipality, KHB Health Center, Wali Office, Wali House, Shabia, Murtafaat khor Rasalمكتب الوالي ,مركز الشرطه,المركز الصحي, الشعبيه والسرحات ",,130,9,2.17,B,No,0.325,100,Manually Open,825
+12,82716,11KV/Z1/383/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/383/2025
+((9/2/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN01,Trip Relay ,Asset/PG clamp fault/PG clamp fault at TX-288/200KVA,"1/. 06:01 (02-09-25)hrs 11KV Feeder K_LN01 tripped
+2/. 06:04hrs 11KV Feeder K_LN01 autoreclosed holding okay
+3/.  supply restored to all areas. 
+4/. 07:37hrs Network Engineer did line Patrolling and Found PG clamp Fault in TX-288(200KVA) 
+5/. 07:43hrs RMU-39 outgoing to Tx-177 manually opened
+6/. 07:46hrs Test Voltage on OHL near to TX-288 Confirmed
+7/. 07:48hrs CME-1 before TX-288 applied
+8/. 07:52hrs CME-2 after TX-288 applied
+9/. 07:54hrs EPTW NO :281466  Issued for to replace PG clamp fault at TX-288/200KVA
+10/. 08:04hrs EPTW NO :281466 cancelled
+11/. 08:05hrs CME-1 before TX-288 removed
+12/. 08:07hrs CME-2 after TX-288 removed
+13/. 08:09hrs 11KV Feeder K_LN01 opened by SCADA 
+14/. 08:10hrs RMU-39 outgoing to Tx-177 closed  manually
+15/. 08:11hrs 11KV Feeder K_LN01 closed by SCADA
+16/.  Supply restored to all area and System Back to Normal  
+","06:00-
+06:03"," Post Office, National High Way( To Sohar), OIFC, Oman Arab Bank, Qasbiat Al Zaab, Qasbiat Al Hawasna,harah jadidah , khor rusal,q.zaab&q.hawasnah مسيله,سور الدواحنه, خور رسل,قصبية الزعاب و قصبية الحواسنه ",,134,3,2.23,B,No,0.1117,100,Protection Trip,585
+,,,,,,,,,,,,,"07:43-
+08:11"," Post Office, National High Way( To Sohar), OIFC, Oman Arab Bank, Qasbiat Al Zaab, Qasbiat Al Hawasna,harah jadidah , khor rusal,q.zaab&q.hawasnah مسيله,سور الدواحنه, خور رسل,قصبية الزعاب و قصبية الحواسنه ",,75,28,1.25,A,No,0.5833,70,Manually Open,410
+,,,,,,,,,,,,,"08:09-
+08:11"," Post Office, National High Way( To Sohar), OIFC, Oman Arab Bank, Qasbiat Al Zaab, Qasbiat Al Hawasna,harah jadidah , khor rusal,q.zaab&q.hawasnah مسيله,سور الدواحنه, خور رسل,قصبية الزعاب و قصبية الحواسنه ",,32,2,0.53,A,No,0.0178,30,Manually Open,176
+16,82827,11KV/Z1/404/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/404/2025
+((9/16/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN03,Nil(Manually opened),HRC Fuse Blown/Due to unknown cause/RMU TX-13 (1000KVA) HFU Fuse Blown Out,"1/. 11:12 (16-09-25)hrs  TX  13/1000KVA  LV fuse  removed
+2/. 11:13hrs HFU at  towarsd TX  13/1000KVA  OF 11KV Feeder 3 manually opened
+3/. 11:37hrs Test voltage @TX  13/1000KVA  confirmed
+4/. 11:37hrs CME1 @HFU at  towarsd TX  13/1000KVA  applied 
+5/. 11:42hrs EPTW NO:281551 issued
+6/. 11:49hrs EPTW NO:281551 cancelled
+7/. 11:51hrs CME1 @HFU at  towarsd TX  13/1000KVA  removed
+8/. 11:51hrs 11KV Feeder K_LN03 opened by SCADA 
+9/. 11:54hrs HFU at  towarsd TX  13/1000KVA  OF 11KV Feeder 3 closed manually
+10/. 11:56hrs 11KV Feeder K_LN03 closed by SCADA
+11/.  supply  restored to all areas & system was back to normal. 
+12/. 13:01hrs HFU of TX 13 tripped
+13/. 13:13hrs LV back feeding  done
+14/. 13:15hrs CME1 @HFU at  towarsd TX  13/1000KVA  applied 
+15/. 14:47hrs EPTW NO :281552 FOR replacing HRC Fuse And faulty TX-13
+16/. 17:11hrs EPTW NO :281552 Cancelled
+17/. 17:13hrs CME1 @HFU at  towarsd TX  13/1000KVA  removed
+18/. 17:15hrs 11KV Feeder K_LN03 opened by SCADA 
+19/. 17:16hrs HFU of TX 13 closed manually
+20/. 17:17hrs 11KV Feeder K_LN03 closed by SCADA
+21/.  supply  restored to all areas & system was back to normal. 
+","11:12-
+11:56",TX-13/1000KVA FEEDING AREA,,3,44,0.05,A,No,0.0367,4,Manually Open,5
+,,,,,,,,,,,,,"11:51-
+11:56"," Shell Filling Stn., AlHara Al Jadeeda, Albreekمحطة شل, الحاره الجديده وجزء من البريك ",,71,5,1.18,A,No,0.0986,96,Manually Open,110
+,,,,,,,,,,,,,"13:01-
+13:13",TX-13/1000KVA FEEDING AREA,,3,12,0.05,A,No,0.01,4,Manually Open,5
+,,,,,,,,,,,,,"17:15-
+17:17"," Shell Filling Stn., AlHara Al Jadeeda, Albreekمحطة شل, الحاره الجديده وجزء من البريك ",,85,2,1.42,A,No,0.0472,96,Manually Open,110
+17,82867,11KV/Z1/408/2025,NB,Khabourah,11KV,"NB/
+Khabourah/
+11KV/Z1/408/2025
+((9/19/2025))",AL KHABOURAH 01 33/11 KV Primary Substation,,11KV Feeder K_LN01,Trip Relay 86,Others/Transient Fault/On line patrolling no visible cause found,"1/. 01:06 (19-09-25)hrs 11KV Feeder K_LN01 tripped
+2/. 01:09hrs 11KV Feeder K_LN01 autoreclosed holding okay
+3/.  supply  restored to all areas & system was back to normal.
+","01:06-
+01:09"," Post Office, National High Way( To Sohar), OIFC, Oman Arab Bank, Qasbiat Al Zaab, Qasbiat Al Hawasna,harah jadidah , khor rusal,q.zaab&q.hawasnah مسيله,سور الدواحنه, خور رسل,قصبية الزعاب و قصبية الحواسنه ",,178,3,2.97,B,No,0.1483,100,Protection Trip,585
+,,,,,,,,,,,,,,,,,,,,,,,,

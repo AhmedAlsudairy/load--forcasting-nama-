@@ -1,0 +1,22 @@
+{
+  "model_type": "Enhanced XGBoost",
+  "target_feeder": "LN01",
+  "original_performance": {
+    "rmse": 9.8969,
+    "mae": 7.3805,
+    "r2": 0.5868
+  },
+  "enhanced_performance": {
+    "rmse": 2.2004,
+    "mae": 1.6274,
+    "r2": 0.9789
+  },
+  "improvements": {
+    "rmse_improvement_pct": 77.77,
+    "r2_improvement_pct": 66.81,
+    "rmse_reduction": 7.6965,
+    "mae_reduction": 5.7531,
+    "r2_increase": 0.3921
+  },
+  "analysis_date": "2025-11-11T23:17:05.057628"
+}

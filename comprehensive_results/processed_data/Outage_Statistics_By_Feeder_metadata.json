@@ -1,0 +1,30 @@
+{
+  "dataset_name": "Outage_Statistics_By_Feeder",
+  "shape": [
+    8,
+    5
+  ],
+  "columns": [
+    "Feeder",
+    "Total Hours",
+    "Outage Hours",
+    "Outage %",
+    "Availability %"
+  ],
+  "dtypes": {
+    "Feeder": "object",
+    "Total Hours": "int64",
+    "Outage Hours": "int64",
+    "Outage %": "float64",
+    "Availability %": "float64"
+  },
+  "memory_usage_mb": 0.000774383544921875,
+  "missing_values": {
+    "Feeder": 0,
+    "Total Hours": 0,
+    "Outage Hours": 0,
+    "Outage %": 0,
+    "Availability %": 0
+  },
+  "created_on": "2025-11-11T21:05:33.053536"
+}
