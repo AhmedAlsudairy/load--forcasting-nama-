@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Load Forecasting for 11/33kV Substation</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Load Forecasting for 11/33kV Substation Using XGBoost & Ensemble Learning</h1>
+        <p>Authors: Ahmed Khalifa Alsudairy, Ahmed Mohammed Alyahyai, Marwan Saif Al Fudhili</p>
+        <p>Supervisor: Shaik Abdul Saleem</p>
+        <p>Institution: University of Technology and Applied Sciences</p>
+    </header>
+    
+    <main>
+        <section id="introduction">
+            <h2>Introduction & Problem</h2>
+            <p>Current manual forecasting fails to capture nonlinear demand patterns, leading to grid instability and high costs.</p>
+            <p>Goal: Develop a high-precision ML model to predict hourly loads using SCADA and weather data.</p>
+        </section>
+
+        <section id="methodology">
+            <h2>Methodology</h2>
+            <p>Data Pipeline: Data Cleaning → Time Alignment → Feature Selection (Load, Temp, Humidity, Maintenance).</p>
+            <p>Models Used: ARIMA, SARIMA, Prophet, LSTM, XGBoost.</p>
+            <p>Advanced Technique: Stacked Ensemble (Meta-classifier combining base models).</p>
+        </section>
+
+        <section id="results">
+            <h2>Results</h2>
+            <p>XGBoost Performance: Tuned model improved RMSE by 77.77% (9.89 → 2.20) and R2 from 0.58 → 0.9789.</p>
+            <p>Best Model: Stacked Ensemble achieved R2 = 0.9955 and RMSE = 1.02.</p>
+            <div class="visuals">
+                <div class="chart" id="rmse-comparison">[Bar Chart: RMSE Comparison]</div>
+                <div class="chart" id="actual-vs-predicted">[Line Chart: Actual vs. Predicted Load]</div>
+            </div>
+        </section>
+
+        <section id="conclusion">
+            <h2>Conclusion</h2>
+            <p>The Stacked Ensemble model successfully captures complex nonlinear relationships, offering a reliable tool for efficient power generation planning and grid reliability.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Project Analysis (Mar 2024 – Aug 2025) | Tools: Python, Pandas, Scikit-Learn, TensorFlow, XGBoost.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

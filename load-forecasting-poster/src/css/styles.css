@@ -1,0 +1,64 @@
+:root {
+    --mint-teal: #66CDAA;
+    --background-color: white;
+    --text-color: darkgrey;
+    --header-font: 'Roboto', sans-serif;
+    --body-font: 'Open Sans', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--body-font);
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--mint-teal);
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+h2, h3 {
+    font-weight: bold;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.section {
+    background-color: rgba(102, 205, 170, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: var(--mint-teal);
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.chart {
+    width: 100%;
+    height: 300px;
+    margin: 20px 0;
+}
+
+.chart:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}

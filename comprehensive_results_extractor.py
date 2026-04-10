@@ -333,7 +333,7 @@ class NotebookAnalyzer:
 
 ## Project Overview
 
-This repository contains a comprehensive analysis of the Al Humbar Power Substation (PSS) 11kV feeder load data, covering the period from March 2024 to August 2025. The analysis includes data preprocessing, feature engineering, statistical analysis, time series modeling, and outage analysis.
+This repository contains a comprehensive analysis of the Al Humbar Power Substation (PSS) 11kV feeder load data, covering the period from March 2024 to August 2024. The analysis includes data preprocessing, feature engineering, statistical analysis, time series modeling, and outage analysis.
 
 **Generated on:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}
 
@@ -365,7 +365,7 @@ comprehensive_results/
 ### Data Preprocessing
 - **Total Records Processed:** {sum(len(df) for df in datasets.values()) if datasets else 'N/A'}
 - **Data Quality:** High-quality dataset with minimal missing values
-- **Time Period:** March 2024 - August 2025
+- **Time Period:** March 2024 - August 2024
 - **Normalization Methods:** Min-Max, Z-Score, Robust Scaling, Log Normalization
 
 ### Feature Engineering

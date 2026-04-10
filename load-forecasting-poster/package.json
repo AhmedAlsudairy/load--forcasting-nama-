@@ -1,0 +1,22 @@
+{
+  "name": "load-forecasting-poster",
+  "version": "1.0.0",
+  "description": "A scientific poster for Load Forecasting using XGBoost and Ensemble Methods.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step not defined'"
+  },
+  "keywords": [
+    "load forecasting",
+    "XGBoost",
+    "ensemble methods",
+    "machine learning",
+    "poster"
+  ],
+  "author": "Ahmed Khalifa Alsudairy, Ahmed Mohammed Alyahyai, Marwan Saif Al Fudhili",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  }
+}
