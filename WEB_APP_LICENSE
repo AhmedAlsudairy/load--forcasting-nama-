@@ -1,0 +1,40 @@
+ACADEMIC-USE LICENSE
+
+Copyright (c) 2025-2026 Ahmed Khalifa Alsudairi, Ahmed Mohammed Alyahyaai,
+                       Marwan Saif Al Fudhili, and Dr. Shaik Abdul Saleem
+University of Technology and Applied Sciences, Suhar (UTAS-Suhar), Oman.
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use
+the Software for the following purposes:
+
+  (a) Non-commercial academic research and teaching.
+  (b) Reproducibility verification of the accompanying Final Year Project
+      Report titled "Stacked Ensemble Learning Framework for Short-Term Load
+      Forecasting in 11kV Feeder Networks".
+  (c) Educational purposes in degree-granting institutions.
+
+The following restrictions apply:
+
+  1. COMMERCIAL USE. Any commercial use, redistribution, hosting as a paid
+     service, or inclusion in a commercial product requires prior written
+     permission from all copyright holders.
+
+  2. ATTRIBUTION. Any derivative work, publication, or presentation must
+     cite the original Final Year Project Report and acknowledge the authors
+     and supervisor (see CITATION block in README.md).
+
+  3. DATA. SCADA data used in training the models is proprietary to Nama
+     Distribution Company (NDC), Oman, and is NOT redistributed with this
+     repository. Users must obtain their own data.
+
+  4. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+     ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+     WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+     NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+     BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+     ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+     CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+     SOFTWARE.

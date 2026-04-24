@@ -1,0 +1,60 @@
+# Node / Next.js
+node_modules/
+.next/
+.build/
+out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.ipynb_checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large data (opt-in to commit explicitly)
+*.parquet
+*.pkl
+*.pickle
+*.h5
+*.joblib
+*.onnx
+
+# Logs
+*.log
+.logs/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+*.lcov
+
+# Abacus/deploy artifacts
+.deploy/
+.abacus.donotdelete
+.abacus/

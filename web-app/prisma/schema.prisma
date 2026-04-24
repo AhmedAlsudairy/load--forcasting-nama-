@@ -1,0 +1,87 @@
+generator client {
+    provider = "prisma-client-js"
+    binaryTargets = ["native", "linux-musl-arm64-openssl-3.0.x"]
+    output = "/home/ubuntu/load_forecasting_app/nextjs_space/node_modules/.prisma/client"
+}
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String    @unique
+  password      String
+  role          String    @default("viewer")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  uploads       DataUpload[]
+}
+
+model HistoricalLoad {
+  id            String   @id @default(cuid())
+  timestamp     DateTime
+  feederLN01    Float
+  feederLN02    Float?
+  feederLN03    Float?
+  feederLN04    Float?
+  feederLN05    Float?
+  feederLN06    Float?
+  feederLN07    Float?
+  feederLN08    Float?
+  temperatureC  Float?
+  humidityPct   Float?
+  maintenanceLN01 Boolean @default(false)
+
+  @@index([timestamp], type: BTree)
+}
+
+model Prediction {
+  id            String   @id @default(cuid())
+  timestamp     DateTime
+  actualLoad    Float?
+  lstmPred      Float?
+  xgboostPred   Float?
+  ensemblePred  Float?
+  splitType     String   @default("test")
+
+  @@index([timestamp], type: BTree)
+  @@index([splitType])
+}
+
+model ModelMetric {
+  id           String   @id @default(cuid())
+  modelName    String
+  metricName   String
+  metricValue  Float
+  splitType    String   @default("test")
+  updatedAt    DateTime @default(now())
+
+  @@unique([modelName, metricName, splitType])
+}
+
+model FeatureImportance {
+  id           String   @id @default(cuid())
+  modelName    String
+  featureName  String
+  importance   Float
+  rank         Int
+
+  @@unique([modelName, featureName])
+}
+
+model DataUpload {
+  id              String   @id @default(cuid())
+  fileName        String
+  cloudStoragePath String
+  isPublic        Boolean  @default(false)
+  status          String   @default("pending")
+  rowCount        Int?
+  uploadedBy      String
+  user            User     @relation(fields: [uploadedBy], references: [id])
+  createdAt       DateTime @default(now())
+
+  @@index([uploadedBy])
+}
